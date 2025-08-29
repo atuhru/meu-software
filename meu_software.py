@@ -5,3 +5,5 @@ if __name__ == "__main__":
  print(saudacao(nome))
  if not nome.strip():
  nome = "Usuário"
+ return f"OLÁ, {nome.upper()}! BEM-VINDO AO SOFTWARE."
+ return f"OLÁ, {nome.upper()}! BEM-VINDO AO SOFTWARE."
